@@ -45,14 +45,14 @@ const trustPoints = [
 ];
 
 const faqs = [
-  { q: "What is Mahadev Book Online Betting ID?", a: "The Mahadev Book Online Betting ID is a verified account that lets you access betting services such as cricket, casino, poker, and more. With this ID, users can deposit funds, place bets, and enjoy a secure gaming experience." },
-  { q: "How does Mahadev Book work?", a: "Mahadev Book acts as a trusted aggregator. Once you request an ID via WhatsApp, our support agents set up your credentials. You add funds via UPI or bank transfer, receive your betting chips, and log in to the official exchange site. Your winnings can be requested via WhatsApp and are transferred directly to your bank account." },
-  { q: "How do I register for a new Online Betting ID?", a: "Simply click on any 'Get ID' button to open a chat with our verified agent on WhatsApp. Send a request, provide basic details (name, contact), choose your deposit amount, and your ID will be generated in less than 5 minutes." },
-  { q: "What games can I play with my Mahadev Book ID?", a: "You can bet on all major sports including Cricket (IPL, World Cup, Test matches), Football (Premier League, UEFA), Tennis, and E-sports. You also get access to classic Indian card games like Teen Patti, Andar Bahar, and live casinos." },
-  { q: "How do I deposit money into my Mahadev Book account?", a: "Depositing is quick and secure. Our agents will provide verified UPI IDs, GPay details, or bank accounts. Once you make the payment and send a screenshot, your betting chips will be instantly credited to your ID." },
-  { q: "How do I withdraw my winnings?", a: "Withdrawals are available 24/7. Text your WhatsApp agent with your ID username and the amount you want to withdraw. Provide your UPI ID or bank account details, and the funds will be transferred to you in 5 to 10 minutes." },
-  { q: "Is Mahadev Book legal in India?", a: "Mahadev Book operates in a legal grey area. Online betting is governed by state-specific laws in India. While there is no federal law banning online betting platforms hosted outside India, some states have their own restrictions. We advise users to check local regulations." },
-  { q: "Is Mahadev Book safe and trusted?", a: "Yes. With over 1.2 million active users and millions of completed transactions since 2018, Mahadev Book is widely regarded as India's most stable and secure online betting bookmaker." }
+  { q: "What is Mahadev Book Online Betting ID ?", a: "The Mahadev Book Online Betting ID is a verified account that lets you access betting services such as cricket, casino, poker, and more. With this ID, users can deposit funds, place bets, and enjoy a secure gaming experience." },
+  { q: "How does Mahadev Book work ?", a: "Mahadev Book acts as a trusted aggregator. Once you request an ID via WhatsApp, our support agents set up your credentials. You add funds via UPI or bank transfer, receive your betting chips, and log in to the official exchange site. Your winnings can be requested via WhatsApp and are transferred directly to your bank account." },
+  { q: "How to register for new Online Betting ID ?", a: "Simply click on any 'Get ID' button to open a chat with our verified agent on WhatsApp. Send a request, provide basic details (name, contact), choose your deposit amount, and your ID will be generated in less than 5 minutes." },
+  { q: "What games can I play with my Mahadev Book ID ?", a: "You can bet on all major sports including Cricket (IPL, World Cup, Test matches), Football (Premier League, UEFA), Tennis, and E-sports. You also get access to classic Indian card games like Teen Patti, Andar Bahar, and live casinos." },
+  { q: "How to make deposit in my Mahadev Book ?", a: "Depositing is quick and secure. Our agents will provide verified UPI IDs, GPay details, or bank accounts. Once you make the payment and send a screenshot, your betting chips will be instantly credited to your ID." },
+  { q: "How to withdraw my Mahadev Book Winnings ?", a: "Withdrawals are available 24/7. Text your WhatsApp agent with your ID username and the amount you want to withdraw. Provide your UPI ID or bank account details, and the funds will be transferred to you in 5 to 10 minutes." },
+  { q: "Is Mahadev Book legal in India ?", a: "Mahadev Book operates in a legal grey area. Online betting is governed by state-specific laws in India. While there is no federal law banning online betting platforms hosted outside India, some states have their own restrictions. We advise users to check local regulations." },
+  { q: "Is Mahadev Book safe and trusted ?", a: "Yes. With over 1.2 million active users and millions of completed transactions since 2018, Mahadev Book is widely regarded as India's most stable and secure online betting bookmaker." }
 ];
 
 const tickerItems = [
@@ -87,7 +87,7 @@ export default function Home() {
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-rose-400 to-red-500">Game Experience</span>
             </h1>
             <p className="text-zinc-400 text-lg max-w-md leading-relaxed">
-              Join the most trusted community of players. Fast payouts, secure transactions, and 60K+ live events waiting for you.
+              Join the most trusted community of players. Get instant payouts, secure payments and 60K+ live events.
             </p>
             <a href={whatsappUrl} className="inline-flex items-center gap-3 bg-gradient-to-r from-rose-500 to-red-600 text-white font-bold px-8 py-4 rounded-2xl hover:scale-105 transition-transform shadow-[0_10px_30px_rgba(225,29,72,0.3)]">
               <MessageSquare className="w-5 h-5" /> Claim Your ID
@@ -117,8 +117,8 @@ export default function Home() {
       {/* What is Mahadev - ZigZag Layout */}
       <section className="relative z-10 py-24 px-6 max-w-7xl mx-auto">
         <div className="text-center mb-16">
-          <h2 className="text-4xl font-black mb-4">WHAT IS <span className="text-rose-500">MAHADEV BOOK?</span></h2>
-          <p className="text-zinc-400 max-w-2xl mx-auto">We bridge the gap between players and premier sportsbooks. Experience top-tier betting with the most trusted platform.</p>
+          <h2 className="text-4xl font-black mb-4">WHAT IS <span className="text-rose-500">MAHADEV BOOK ?</span></h2>
+          <p className="text-zinc-400 max-w-2xl mx-auto">We act as a bridge between players and bookmakers. Play best betting sites with trusted Mahadev Book.</p>
         </div>
         <div className="grid md:grid-cols-2 gap-16">
           <div className="space-y-8">
