@@ -7,9 +7,48 @@ export interface BlogPost {
   icon: string;
   content: string;
   readTime: string;
+  buttonText?: string;
+  customUrl?: string;
 }
 
 export const blogPosts: BlogPost[] = [
+  {
+    slug: "the-hundred-2026-betting-guide",
+    title: "The Hundred 2026: Why Everything You Know About T20 Betting Needs an Upgrade",
+    excerpt: "The 2026 season of The Hundred kicks off on July 21st, and if you’re approaching it with the same strategy you use for a standard T20 league, you’re missing the point. The Hundred isn’t just 'T20 with fewer balls'—it’s a completely different rhythm, and that rhythm is where the betting value is hidden.",
+    date: "July 28, 2026",
+    category: "Cricket",
+    icon: "🏏",
+    readTime: "5 min read",
+    buttonText: "Show More",
+    customUrl: "/the-hundred-2026-betting-guide/",
+    content: `
+      <p>The 2026 season of The Hundred kicks off on July 21st, and if you’re approaching it with the same strategy you use for a standard T20 league, you’re missing the point. The Hundred isn’t just "T20 with fewer balls"—it’s a completely different rhythm, and that rhythm is where the betting value is hidden.</p>
+      
+      <h3>1. The "Dot Ball" Pressure Cooker</h3>
+      <p>In a T20 match, a dot ball is a minor setback. In The Hundred, with only 100 deliveries per innings, a dot ball is a disaster. Because the total number of balls is lower, every single ball carries significantly more weight.</p>
+      <p><strong>Betting Insight:</strong> Look for "Total Wickets" markets early in the innings. Because batters feel the "urge to merge" (score quickly) much earlier than in T20s, the risk of early-order collapses is statistically higher. If a team’s top three are aggressive, look for over/under lines on their total runs that might be inflated by T20-era data.</p>
+      
+      <h3>2. The 10-Ball Spell: A Tactical Weapon</h3>
+      <p>One of the most fascinating quirks of this format is the captain’s ability to let a bowler go for ten balls straight. This is the ultimate "momentum killer."</p>
+      <p><strong>In-Play Strategy:</strong> Watch the middle overs. If a batter is struggling to find the boundary, captains will often use this 10-ball block to suffocate the scoring rate. If you see a bowler on a 10-ball spell successfully pinning down a batter, that is the perfect moment to bet "Under" on the total runs for that specific 10-ball set.</p>
+      
+      <h3>3. Powerplay Dynamics: The First 25 Balls</h3>
+      <p>The 25-ball powerplay is where the game is often won or lost. Unlike the 30-ball powerplay in T20, this condensed start forces openers to take extreme risks from ball one.</p>
+      <p><strong>The "Value" Play:</strong> Check the historical performance of openers at specific venues like Lord’s or The Oval. If the pitch is known to be "tricky" or low-scoring, don't blindly bet on high Powerplay totals. Market expectations often assume high scoring because it’s "The Hundred," but local venue data might suggest a much more attritional game.</p>
+      
+      <h3>4. The Strategic Timeout</h3>
+      <p>Each bowling side gets a 90-second timeout. Don't skip this part! It’s the only time the game truly stops.</p>
+      <p><strong>Betting Tip:</strong> When a captain calls a timeout, it’s usually because the batting side is getting away from them. Use these 90 seconds to check if the bookmaker’s "Next Wicket" odds have spiked. Often, the market overreacts to a timeout, creating a great entry point to bet on the batting team if you think they’re just about to settle in.</p>
+      
+      <h3>Final Thoughts for 2026</h3>
+      <p>With the recent ownership changes and team rebrands (like the shift to MI London and Sunrisers Leeds), previous years' form guides are less reliable than ever. Treat this season as a blank slate. Focus on individual player form—especially those coming off hot streaks in other franchise leagues—and don't let the "franchise brand" fool you into thinking a team is automatically a powerhouse.</p>
+      
+      <h3>FAQ</h3>
+      <p><strong>Is The Hundred the same as T20?</strong> Statistically, they are grouped together, but tactically, the shorter innings make it a game of higher volatility.</p>
+      <p><strong>Why is betting on The Hundred different?</strong> The shorter match duration and condensed ball count mean teams have less room for "recovery" if they start slow.</p>
+    `
+  },
   {
     slug: "benefits-of-verified-id-2025",
     title: "Benefits of Having a Verified Lotus Book ID in 2025",
